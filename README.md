@@ -6,13 +6,107 @@ Open files from 12 source formats. View, design, and manage your database on an 
 
 [Download DatabaseVisualizer.html](https://github.com/LocalStudioDownload/database-visualizer-app/releases/download/2026.12.06/DatabaseVisualizer.html) · [Product Showcase](https://localstudiodownload.github.io/database-visualizer-app/) · [Official Website](https://databasevisualizer.com/) · [Feedback](https://github.com/LocalStudioDownload/database-visualizer-app/issues/new/choose)
 
-[![Database Visualizer animated product demonstration](docs/media/readme-demo.gif)](https://localstudiodownload.github.io/database-visualizer-app/#demo)
+[Tables Group](#tables-group-close-up) · [Design View](#design-view) · [Product Demonstration](#product-demonstration)
 
-## Work Inside the Map
+## Screenshots
 
-Add cloud provider icons and custom objects alongside your schema. Name connections, choose their width and dash style, and animate them with moving dashes or signal pulses. Open live table records directly from the map.
+### Harborline Supply Schema Map
 
-[![Cloud provider icons and named connectors in the illustrative Harborline Order Pipeline](docs/media/animated-order-pipeline.jpg)](https://localstudiodownload.github.io/database-visualizer-app/#screenshots)
+A complete view of the sample database with tables, relationships, queries, views, and stored procedures.
+
+[![Harborline Supply Schema Map](docs/media/schema-map-overview.jpg)](docs/media/schema-map-overview.jpg)
+
+### Tables Group Close-Up
+
+See all ten Harborline tables with their row counts and previews.
+
+[![Tables Group Close-Up](docs/media/tables-group-closeup.jpg)](docs/media/tables-group-closeup.jpg)
+
+### Design View
+
+Inspect joins and selected columns from Orders, Customers, and SalesReps.
+
+[![Design View](docs/media/query-design-view.jpg)](docs/media/query-design-view.jpg)
+
+### Live Orders Panel
+
+Open sample records directly inside the diagram.
+
+[![Live Orders Panel](docs/media/live-orders.jpg)](docs/media/live-orders.jpg)
+
+### Query Results
+
+Inspect the result rows from the saved Recent Customer Orders query.
+
+[![Query Results](docs/media/query-results.jpg)](docs/media/query-results.jpg)
+
+### Table and Column Designer
+
+Inspect the Orders table’s column names, types, and primary key.
+
+[![Table and Column Designer](docs/media/table-design-view.jpg)](docs/media/table-design-view.jpg)
+
+### Relationships Group
+
+See the sample’s foreign key relationships grouped together.
+
+[![Relationships Group](docs/media/relationships-group.jpg)](docs/media/relationships-group.jpg)
+
+### Views Group
+
+Browse saved views such as Customer Directory and Order Totals.
+
+[![Views Group](docs/media/views-group.jpg)](docs/media/views-group.jpg)
+
+### Stored Procedures Group
+
+Find saved procedure definitions on the map.
+
+[![Stored Procedures Group](docs/media/procedures-group.jpg)](docs/media/procedures-group.jpg)
+
+### Working Object Panels
+
+Open tables, inspect records, and keep related objects close to the map.
+
+[![Working Object Panels](docs/media/working-object-panels.jpg)](docs/media/working-object-panels.jpg)
+
+### Cloud Icons and Named Connections
+
+Cloudflare, AWS, and Google Cloud icons on an illustrative order pipeline.
+
+[![Cloud Icons and Named Connections](docs/media/animated-order-pipeline.jpg)](docs/media/animated-order-pipeline.jpg)
+
+### Connection Settings
+
+Name a connection, set its line thickness, and choose moving dashes or a signal pulse.
+
+[![Connection Settings](docs/media/connection-settings.jpg)](docs/media/connection-settings.jpg)
+
+### Database Export
+
+Choose sample database objects and an export format.
+
+[![Database Export](docs/media/export-workspace.jpg)](docs/media/export-workspace.jpg)
+
+### Open a Data File
+
+All 12 formats on the Visualizer opening screen.
+
+[![Open a Data File](docs/media/open-data-file.jpg)](docs/media/open-data-file.jpg)
+
+### Local Security Check
+
+Verify protections alongside the live Orders grid.
+
+[![Local Security Check](docs/media/local-security.jpg)](docs/media/local-security.jpg)
+
+## Product Demonstration
+
+See named connections in motion, change their thickness and animation, and open live Orders records directly from the map.
+
+[![Database Visualizer animated connector preview](docs/media/readme-demo.gif)](https://localstudiodownload.github.io/database-visualizer-app/#demo)
+
+[Watch the Full Walkthrough](https://localstudiodownload.github.io/database-visualizer-app/#demo)
 
 ## Visualize, Inspect, and Export
 
