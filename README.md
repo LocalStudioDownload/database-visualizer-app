@@ -1,8 +1,8 @@
 # Database Visualizer
 
-**Your Database. Your Workspace.**
+**Your Database Reimagined.**
 
-Trace relationships, open live data panels, and design queries without leaving the database canvas. Free, local-first software in a single offline HTML file.
+Open files from 12 source formats. View, design, and manage your database on an interactive canvas. Work completely offline. Free, local-first software in a single offline HTML file.
 
 [Download DatabaseVisualizer.html](https://github.com/LocalStudioDownload/database-visualizer-app/releases/download/2026.12.06/DatabaseVisualizer.html) · [Product Showcase](https://localstudiodownload.github.io/database-visualizer-app/) · [Official Website](https://databasevisualizer.com/) · [Feedback](https://github.com/LocalStudioDownload/database-visualizer-app/issues/new/choose)
 
@@ -10,9 +10,9 @@ Trace relationships, open live data panels, and design queries without leaving t
 
 ## Work Inside the Map
 
-Fit the schema on the canvas, then bring live tables and supported query results into view. Custom application components and connections can give a schema diagram additional context.
+Add cloud provider icons and custom objects alongside your schema. Name connections, choose their width and dash style, and animate them with moving dashes or signal pulses. Open live table records directly from the map.
 
-[![The built-in Harborline Supply schema on the Visualizer canvas](docs/media/harborline-schema.jpg)](https://localstudiodownload.github.io/database-visualizer-app/#screenshots)
+[![Cloud provider icons and named connectors in the illustrative Harborline Order Pipeline](docs/media/animated-order-pipeline.jpg)](https://localstudiodownload.github.io/database-visualizer-app/#screenshots)
 
 ## Visualize, Inspect, and Export
 
@@ -27,17 +27,17 @@ Fit the schema on the canvas, then bring live tables and supported query results
 | Engine or Format | Common Inputs |
 | --- | --- |
 | [Microsoft SQL Server](https://localstudiodownload.github.io/sql-server/) | MDF, BAK, BACPAC, DACPAC |
-| [SQLite](https://localstudiodownload.github.io/sqlite/) | SQLite, SQLite3, DB |
-| [PostgreSQL](https://localstudiodownload.github.io/postgresql/) | Plain SQL dumps |
-| [MySQL](https://localstudiodownload.github.io/mysql/) | SQL dumps |
-| [MariaDB](https://localstudiodownload.github.io/mariadb/) | SQL dumps |
-| [Oracle Database](https://localstudiodownload.github.io/oracle/) | SQL and DDL scripts |
-| [Microsoft Access](https://localstudiodownload.github.io/microsoft-access/) | MDB, ACCDB |
-| [DuckDB](https://localstudiodownload.github.io/duckdb/) | DuckDB and Parquet |
+| [PostgreSQL](https://localstudiodownload.github.io/postgresql/) | Plain SQL Dumps |
+| [MySQL](https://localstudiodownload.github.io/mysql/) | SQL Dumps |
+| [MariaDB](https://localstudiodownload.github.io/mariadb/) | SQL Dumps |
+| [Oracle Database](https://localstudiodownload.github.io/oracle/) | SQL and DDL Scripts |
 | [MongoDB](https://localstudiodownload.github.io/mongodb/) | BSON and Extended JSON |
-| [CSV and TSV](https://localstudiodownload.github.io/csv/) | Delimited files |
+| [Microsoft Access](https://localstudiodownload.github.io/microsoft-access/) | MDB, ACCDB |
+| [SQLite](https://localstudiodownload.github.io/sqlite/) | SQLite, SQLite3, DB |
+| [DuckDB](https://localstudiodownload.github.io/duckdb/) | DuckDB and Parquet |
+| [CSV and TSV](https://localstudiodownload.github.io/csv/) | Delimited Files |
 | [JSON](https://localstudiodownload.github.io/json/) | JSON and JSON Lines |
-| [Microsoft Excel](https://localstudiodownload.github.io/excel/) | XLSX workbooks |
+| [Microsoft Excel](https://localstudiodownload.github.io/excel/) | XLSX Workbooks |
 
 ## Get Started
 
