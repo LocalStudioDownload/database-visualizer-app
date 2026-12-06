@@ -2,13 +2,19 @@
 
 **Your Database Reimagined.**
 
-Open files from 12 source formats. View, design, and manage your database on an interactive canvas. Work completely offline. Free, local-first software in a single offline HTML file.
+Open SQL Server, PostgreSQL, MySQL, MariaDB, Oracle Database, MongoDB, Microsoft Access, SQLite, and DuckDB files or supported dumps. You can also open CSV and TSV files, JSON and JSON Lines files, and Microsoft Excel workbooks.
 
 [Download DatabaseVisualizer.html](https://github.com/LocalStudioDownload/database-visualizer-app/releases/download/2026.12.06/DatabaseVisualizer.html) · [Product Showcase](https://localstudiodownload.github.io/database-visualizer-app/) · [Official Website](https://databasevisualizer.com/) · [Feedback](https://github.com/LocalStudioDownload/database-visualizer-app/issues/new/choose)
 
-[Tables Group](#tables-group-close-up) · [Design View](#design-view) · [Product Demonstration](#product-demonstration)
-
 ## Screenshots
+
+### Open a Data File
+
+All 12 formats on the Visualizer opening screen.
+
+[![Open a Data File](docs/media/open-data-file.jpg)](docs/media/open-data-file.jpg)
+
+[Tables Group](#tables-group-close-up) · [Design View](#design-view) · [Product Demonstration](#product-demonstration)
 
 ### Harborline Supply Schema Map
 
@@ -87,12 +93,6 @@ Name a connection, set its line thickness, and choose moving dashes or a signal 
 Choose sample database objects and an export format.
 
 [![Database Export](docs/media/export-workspace.jpg)](docs/media/export-workspace.jpg)
-
-### Open a Data File
-
-All 12 formats on the Visualizer opening screen.
-
-[![Open a Data File](docs/media/open-data-file.jpg)](docs/media/open-data-file.jpg)
 
 ### Local Security Check
 
