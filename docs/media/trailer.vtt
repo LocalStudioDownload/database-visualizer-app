@@ -1,37 +1,16 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.000
-Your Database. Your Workspace.
-Interactive schema maps with live database objects.
+00:00:00.000 --> 00:00:02.800
+Open a Data File
 
-00:00:03.000 --> 00:00:09.000
-Fit the Schema on One Canvas
-Harborline Supply sample tables, groups, and relationships.
+00:00:02.800 --> 00:00:14.391
+Cloud Provider Icons and Animated Connections
 
-00:00:09.000 --> 00:00:15.000
-Trace How Tables Connect
-Follow relationships between the objects in the sample database.
+00:00:14.391 --> 00:00:21.876
+Name and Style the Reporting Connection
 
-00:00:15.000 --> 00:00:18.000
-Open Live Table Records
-Bring a populated data panel onto the canvas.
+00:00:21.876 --> 00:00:34.591
+Switch From Moving Dashes to a Signal Pulse
 
-00:00:18.000 --> 00:00:22.000
-Keep Objects in Context
-Explore related objects without leaving the map.
-
-00:00:22.000 --> 00:00:28.000
-Design and Inspect Queries
-Review source tables, joins, and query results.
-
-00:00:28.000 --> 00:00:34.000
-Explore Grouped Database Objects
-Locate related tables, views, and stored procedure definitions on the canvas.
-
-00:00:34.000 --> 00:00:39.000
-Export Supported Objects
-Select the data and destination format you need.
-
-00:00:39.000 --> 00:00:45.000
-Get Database Visualizer
-Download the standalone HTML at DatabaseVisualizer.com.
+00:00:34.591 --> 00:00:45.000
+Open the Live Orders Panel
