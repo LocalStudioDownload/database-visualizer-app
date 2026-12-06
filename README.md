@@ -1,6 +1,6 @@
 # Database Visualizer
 
-**Work Inside the Map.**
+**Your Database. Your Workspace.**
 
 Trace relationships, open live data panels, and design queries without leaving the database canvas. Free, local-first software in a single offline HTML file.
 
@@ -12,7 +12,7 @@ Trace relationships, open live data panels, and design queries without leaving t
 
 Fit the schema on the canvas, then bring live tables and supported query results into view. Custom application components and connections can give a schema diagram additional context.
 
-[![Sample Northwind database schema and illustrative application architecture](docs/media/northwind-architecture.webp)](https://localstudiodownload.github.io/database-visualizer-app/#screenshots)
+[![Sample Northwind database schema and illustrative application architecture](docs/media/northwind-architecture.jpg)](https://localstudiodownload.github.io/database-visualizer-app/#screenshots)
 
 ## Visualize, Inspect, and Export
 
