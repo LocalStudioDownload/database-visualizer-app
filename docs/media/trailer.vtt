@@ -1,7 +1,7 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:03.000
-Work Directly in Your Database Map
+Your Database. Your Workspace.
 Interactive schema maps with live database objects.
 
 00:00:03.000 --> 00:00:09.000
@@ -10,7 +10,7 @@ Harborline Supply sample tables, groups, and relationships.
 
 00:00:09.000 --> 00:00:15.000
 Trace How Tables Connect
-Follow schema relationships across the Northwind sample.
+Follow relationships between the objects in the sample database.
 
 00:00:15.000 --> 00:00:18.000
 Open Live Table Records
@@ -25,8 +25,8 @@ Design and Inspect Queries
 Review source tables, joins, and query results.
 
 00:00:28.000 --> 00:00:34.000
-Map Application Components
-Use custom objects and connectors in an illustrative architecture map.
+Explore Grouped Database Objects
+Locate related tables, views, and stored procedure definitions on the canvas.
 
 00:00:34.000 --> 00:00:39.000
 Export Supported Objects
